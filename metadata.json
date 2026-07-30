@@ -1,0 +1,6 @@
+{
+  "name": "Demagh Darsh (دماغ درش)",
+  "description": "Personal Productivity & Focus OS with Student Mode, Focus Engine, and Gamification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
